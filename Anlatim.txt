@@ -1,0 +1,18 @@
+00:00  Fesleğen, restoran siparişlerini ve masa rezervasyonlarını aynı uygulamada yönetiyor. Ziyaretçiler giriş yapmadan menüye bakabilir, kategorileri seçebilir ve ürün arayabilir.
+00:12  Önce Melis adına bir müşteri hesabı oluşturuyorum. Yeni kayıtlara müşteri rolü veriliyor. Şifre sunucuda bcrypt ile özetleniyor ve istemciye geri gönderilmiyor.
+00:24  Yeni hesaptan çıkış yaptım. Şimdi örnek siparişlerin de bulunduğu Ece hesabıyla giriş yapıyorum. Sunucu kimlik doğruladıktan sonra oturum anahtarı veriyor.
+00:36  Sepete bir Margherita ve bir pesto linguine ekledim. Makarna kategorisinde tükenen ürün soluk görünüyor. Bu üründe sepete ekleme düğmesi bulunmuyor.
+00:48  Sayfayı yenilediğimde ürünler sepetimde kaldı. Pizza adedini ikiye çıkardım. Toplam sekiz yüz otuz beş lira oldu. Şimdi siparişi gönderiyorum.
+01:00  Sunucu önce boş bir taslak açtı. Ürün kimlikleri ve adetler gönderildi. Onayda fiyatlar menüden hesaplandı. Sipariş henüz alınmış durumdayken iptal edebilirim.
+01:12  Masa ayırtma sayfasında tarih, saat ve kişi sayısı seçiyorum. Yeterli kapasitesi olan ve bu saat diliminde boş olan masalar listeleniyor.
+01:24  Seçtiğim masa artık rezervasyonlarım sayfasında görünüyor. Müşteri burada yalnız kendi rezervasyonlarını görür. Rezervasyon iptal edilirse masa yeniden kullanılabilir.
+01:36  Aynı masayı aynı tarih ve saat için tekrar ayırtmayı denedim. Sunucu dört yüz dokuz yanıtı verdi. Veritabanındaki kısmi benzersiz indeks de bu çakışmayı önlüyor.
+01:48  Şimdi müşteri hesabıyla mutfağın aktif siparişlerini istedim. Dört yüz üç yanıtı aldım. Kullanıcının oturumu geçerli olsa da bu listeyi yalnızca personel okuyabilir.
+02:00  Ece hesabından çıktım ve personel olarak giriş yaptım. Mutfak ekranı aktif siparişleri en eskiden yeniye gösteriyor. Liste her on saniyede bir yenileniyor.
+02:12  Beş numaralı siparişi hazırlamaya başladım. Sonraki adımlar hazır ve teslim edildi. Sunucu, hazırlık aşamasını atlayan bir isteği kabul etmiyor.
+02:24  Ürünler sayfasında personel menüye yeni yemek ekleyebilir. Malzemesi biten bir yemeği tükendi olarak işaretleyebilir ve daha sonra yeniden satışa açabilir.
+02:36  Düzenleme formunda ürün adı, açıklama, fiyat, kategori ve görsel değiştirilebilir. Önceden onaylanan siparişlerde birim fiyat saklandığı için eski siparişin toplamı değişmez.
+02:48  Masalar ekranında masa numarası, kapasitesi ve bulunduğu bölüm tanımlanıyor. Bir masa numarası ikinci kez kullanılamıyor. Kapasite bilgisi müsaitlik aramasında kullanılıyor.
+03:00  Personel rezervasyonları güne göre listeleyebilir. Böylece hangi masanın hangi saatte, kimin adına ve kaç kişi için ayrıldığını görebilir.
+03:12  Günlük raporda yalnız teslim edilen siparişler sayılıyor. Ciro ve sipariş sayısının yanında satış miktarına göre en çok tercih edilen beş ürün gösteriliyor.
+03:24  Yirmi dokuz otomatik test geçti. Özellikle iki müşterinin aynı masayı eşzamanlı ayırtması, yanlış durum geçişleri ve tükenmiş ürünle sipariş onayı kontrol edildi. Teşekkürler.
