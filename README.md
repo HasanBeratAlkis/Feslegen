@@ -77,6 +77,8 @@ npm run build
 
 Yerel eğitim uygulamasıdır. Ödeme ve kurye takibi içermez. Tarih denetimi gün düzeyindedir. Aynı gün içinde geçmiş bir saat seçilebilir. Sepet aynı tarayıcıdaki kullanıcılar arasında ortaktır. JWT sekme bazında sessionStorage içinde üç saat saklanır. Başarısız siparişlerin taslakları geçmiş ve mutfak listelerinde gösterilmez. Saat ve tarih sunucunun yerel saatine dayanır.
 
+## Tanıtım videosu
+https://youtu.be/VIDEO_KODUN
 Rapor.pdf tasarım ve yapay zekâ beyanını içerir. OpenAI Codex genel geliştirme, test ve dokümantasyon için kullanıldı. Menü görseli yapay zekâ ile üretildi. Oturum ve Windows başlatma kodu Pusula projesinden uyarlandı.
 
 Demo-Sessiz.mp4 ekran görüntülerinden oluşan taslaktır. Anlatim.txt dosyasındaki her bölüm 12 saniyelik bir ekrana karşılık gelir. Teslimden önce sesli anlatım ekleyin, ekip bilgilerinizi tamamlayın, kodu inceleyin ve GitHub deposu ile video bağlantısını dersin teslim yönergesine göre paylaşın. .env, veritabanı, .venv ve node_modules paylaşılmamalıdır.
