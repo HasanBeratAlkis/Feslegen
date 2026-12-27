@@ -78,6 +78,7 @@ npm run build
 Yerel eğitim uygulamasıdır. Ödeme ve kurye takibi içermez. Tarih denetimi gün düzeyindedir. Aynı gün içinde geçmiş bir saat seçilebilir. Sepet aynı tarayıcıdaki kullanıcılar arasında ortaktır. JWT sekme bazında sessionStorage içinde üç saat saklanır. Başarısız siparişlerin taslakları geçmiş ve mutfak listelerinde gösterilmez. Saat ve tarih sunucunun yerel saatine dayanır.
 
 ## Tanıtım videosu
-https://youtu.be/s8_5B0jV4Mk
+Sesli tanıtın videosu: https://youtu.be/s8_5B0jV4Mk
+Demo Videosu: https://youtu.be/9tyi4Dsqz9k
 Rapor.pdf tasarım ve yapay zekâ beyanını içerir. OpenAI Codex genel geliştirme, test ve dokümantasyon için kullanıldı. Menü görseli yapay zekâ ile üretildi.
 
