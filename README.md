@@ -79,5 +79,5 @@ Yerel eğitim uygulamasıdır. Ödeme ve kurye takibi içermez. Tarih denetimi g
 
 ## Tanıtım videosu
 https://youtu.be/s8_5B0jV4Mk
-Rapor.pdf tasarım ve yapay zekâ beyanını içerir. OpenAI Codex genel geliştirme, test ve dokümantasyon için kullanıldı. Menü görseli yapay zekâ ile üretildi. Oturum ve Windows başlatma kodu Pusula projesinden uyarlandı.
+Rapor.pdf tasarım ve yapay zekâ beyanını içerir. OpenAI Codex genel geliştirme, test ve dokümantasyon için kullanıldı. Menü görseli yapay zekâ ile üretildi.
 
